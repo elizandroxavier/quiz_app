@@ -1,7 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
+
 import '../providers/quiz_provider.dart';
 import 'result.dart';
+import '../theme/app_colors.dart';
+
 
 class Quiz extends StatelessWidget {
   const Quiz({super.key});
@@ -52,10 +55,10 @@ class Quiz extends StatelessWidget {
 
                         if (quiz.respondida) {
                           if (i == question.correctID) {
-                            color = Colors.green;
+                            color = AppColors.acerto;
                             icon = Icons.check_circle;
                           } else if (i == quiz.selectedIndex) {
-                            color = Colors.red;
+                            color = AppColors.erro;
                             icon = Icons.cancel;
                           }
                         }

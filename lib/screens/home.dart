@@ -4,12 +4,24 @@ import '../data/questions_data.dart';
 import 'quiz.dart';
 import 'package:provider/provider.dart';
 import '../providers/quiz_provider.dart';
+import '../providers/theme_provider.dart';
 
 class homeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colors = Theme.of(context).colorScheme;
     return Scaffold(
+      appBar: AppBar(
+        backgroundColor: Colors.transparent,
+        actions: [
+          IconButton(
+            onPressed: () => context.read<ThemeProvider>().alternar(),
+            icon: Icon(
+               context.watch<ThemeProvider>().escuro ? Icons.light_mode : Icons.dark_mode,
+            ),
+          ),
+        ],
+      ),
       body: SafeArea(
         child: Center(
           child: ConstrainedBox(
