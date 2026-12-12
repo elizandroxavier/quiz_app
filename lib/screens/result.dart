@@ -37,7 +37,7 @@ class Result extends StatelessWidget {
 
                 children: [
                   const Text(
-                    'Resultado',
+                    'Resultado do Quiz',
                     textAlign: TextAlign.center,
                     style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold),
                   ),
@@ -48,7 +48,7 @@ class Result extends StatelessWidget {
                     style: TextStyle(
                       fontSize: 64,
                       fontWeight: FontWeight.bold,
-                      color: colors.outline,
+                      color: colors.primary,
                     ),
                   ),
                   const SizedBox(height: 18),
@@ -63,6 +63,7 @@ class Result extends StatelessWidget {
                     textAlign: TextAlign.center,
                     style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
                   ),
+                  const SizedBox(height: 48),
                   Row(
                     children: [
                       Expanded(
@@ -152,11 +153,7 @@ class _CartaoResultado extends StatelessWidget {
           const SizedBox(height: 8),
           Text(
             '$valor',
-            style: TextStyle(
-              fontSize: 28,
-              fontWeight: FontWeight.bold,
-              color: cor,
-            ),
+            style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold, color: cor),
           ),
           Text(titulo, style: TextStyle(color: cor)),
         ],

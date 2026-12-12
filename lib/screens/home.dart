@@ -6,7 +6,10 @@ import 'package:provider/provider.dart';
 import '../providers/quiz_provider.dart';
 import '../providers/theme_provider.dart';
 
+// ignore: camel_case_types
 class homeScreen extends StatelessWidget {
+  const homeScreen({super.key});
+
   @override
   Widget build(BuildContext context) {
     final colors = Theme.of(context).colorScheme;
@@ -16,9 +19,7 @@ class homeScreen extends StatelessWidget {
         actions: [
           IconButton(
             onPressed: () => context.read<ThemeProvider>().alternar(),
-            icon: Icon(
-               context.watch<ThemeProvider>().escuro ? Icons.light_mode : Icons.dark_mode,
-            ),
+            icon: Icon(context.watch<ThemeProvider>().escuro ? Icons.light_mode : Icons.dark_mode),
           ),
         ],
       ),
@@ -30,17 +31,13 @@ class homeScreen extends StatelessWidget {
               padding: const EdgeInsets.all(24),
               child: Column(
                 children: [
-                  Icon(
-                    Icons.lightbulb_outline,
-                    size: 96,
-                    color: colors.primary,
-                  ),
+                  Icon(Icons.lightbulb_outline, size: 96, color: colors.primary),
                   const SizedBox(height: 24),
                   const Text(
-                    'Quiz de Conhecimento Geral',
-                    textAlign: TextAlign.center,
-                    style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold),
-                  ),
+                      'Quiz de Conhecimentos Gerais',
+                      textAlign: TextAlign.center,
+                      style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold),
+                    ),
                   const SizedBox(height: 12),
                   Text(
                     '${questions.length} perguntas',
