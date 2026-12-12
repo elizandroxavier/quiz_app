@@ -34,7 +34,7 @@ class homeScreen extends StatelessWidget {
                   Icon(Icons.lightbulb_outline, size: 96, color: colors.primary),
                   const SizedBox(height: 24),
                   const Text(
-                      'Quiz de Conhecimentos Gerais',
+                      'Quiz Interativo sobre o Flutter',
                       textAlign: TextAlign.center,
                       style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold),
                     ),

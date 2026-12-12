@@ -13,7 +13,7 @@ class QuizApp extends StatelessWidget {
     final tema = context.watch<ThemeProvider>();
 
     return MaterialApp(
-      title: 'Quiz Interativo',
+      title: 'Quiz Interativo sobre o Flutter',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.claro,
       darkTheme: AppTheme.escuro,

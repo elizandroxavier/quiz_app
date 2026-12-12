@@ -21,7 +21,7 @@ class Result extends StatelessWidget {
     } else if (percentagem >= 50) {
       mensagem = "Bom trabalho";
     } else {
-      mensagem = "Estuda mais!";
+      mensagem = "Esforça-te mais!";
     }
 
     return Scaffold(

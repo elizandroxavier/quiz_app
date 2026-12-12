@@ -8,4 +8,14 @@ class Question {
     required this.options,
     required this.correctID,
   });
+
+  Question embaralhada() {
+    final certa = options[correctID];
+    final novas = List.of(options)..shuffle();
+    return Question(
+      text: text,
+      options: novas,
+      correctID: novas.indexOf(certa),
+    );
+  }
 }

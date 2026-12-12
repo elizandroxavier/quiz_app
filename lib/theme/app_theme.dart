@@ -16,7 +16,7 @@ class AppTheme {
     colorScheme: ColorScheme.fromSeed(
       seedColor: AppColors.primaria,
       brightness: Brightness.dark,
-      onPrimary: Colors.white,
+      onPrimary: const Color(0xFF121218),
     ),
   );
 }
